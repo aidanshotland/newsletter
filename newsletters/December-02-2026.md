@@ -1,0 +1,31 @@
+### 💻 ### [🤖 OpenAI and Cisco Introduce Shirudo](https://openai.com/index/introducing-shirudo/)
+OpenAI and Cisco have jointly released Shirudo, an open-source runtime designed to protect running Linux systems during active patch rollouts. The tool uses eBPF technology to temporarily block exploits without requiring system reboots or service downtime. Organizations can observe the operational impact of these temporary shields in live production environments before enforcing permanent fixes. [Source: TLDR_DEV](https://openai.com/index/introducing-shirudo/)
+
+### 📊 ### [📊 PostgreSQL 19 Released](https://www.postgresql.org/about/news/postgresql-19-released-3449/)
+PostgreSQL 19 has been officially released, introducing concurrent table repacking to efficiently reclaim storage space while maintaining active read and write operations. The update also enables applications to wait for a standby to replay specific writes and directly return existing rows during insert conflicts. These architectural enhancements significantly streamline high-scale mission-critical database administration and development workflows. [Source: TLDR_DEV](https://www.postgresql.org/about/news/postgresql-19-released-3449/)
+
+### 🚀 ### [🚀 Inside GitHub's New Git Storage Architecture](https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/)
+GitHub has detailed its new Rubicon Git storage architecture, designed to handle thousands of concurrent repository writes and on-demand reads. The system separates immutable Git objects stored in Azure Blob Storage from reference updates processed via a dedicated replicated log. This decoupled design allows compute, storage, and maintenance layers to scale independently while seamlessly supporting thousands of concurrent AI coding agents. [Source: TLDR_DEV](https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/)
+
+### ⚡ ### [⚡ Gemini 4 Carbon Is Now Available](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
+Google has launched Gemini 4 Carbon, targeting complex software engineering, cybersecurity, and scientific reasoning tasks. The model features extended reasoning loops and rigorous verification mechanisms that outperform previous iterations in long-horizon agentic workflows. It is currently available to API developers at an introductory pricing tier of $2 per million input tokens. [Source: TLDR_DEV](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)
+
+### 🔒 ### [🔒 GitHub Actions Lockfiles Reach GA](https://www.infoq.com/news/2026/11/github-actions-lockfiles-ga/)
+GitHub has made workflow dependency lockfiles for GitHub Actions generally available following a brief public preview period. This feature allows CI/CD pipelines to maintain readable tag and branch references while cryptographically pinning the exact commits they resolve to. Consequently, development teams can prevent unauthorized workflow modifications and ensure deterministic build environments. [Source: InfoQ](https://www.infoq.com/news/2026/11/github-actions-lockfiles-ga/)
+
+### 📦 ### [📦 Effect 4.0 Ships with Rewritten Fiber Runtime](https://www.infoq.com/news/2026/11/effect-4-0-release/)
+Effect 4.0 has been released as a dependency-free rewrite featuring an entirely overhauled TypeScript fiber runtime for structured concurrency. The development team reports a dramatic bundle size reduction from 35.6 kB to 7.1 kB alongside significantly higher throughput metrics. Additionally, this major version guarantees long-term enterprise support through September 2029. [Source: InfoQ](https://www.infoq.com/news/2026/11/effect-4-0-release/)
+
+### 🌐 ### [🌐 Announcing the GraphQL over HTTP Specification](https://graphql.org/blog/2026-11-12-announcing-graphql-over-http-spec/)
+The official GraphQL over HTTP specification has been released, standardizing how client requests and server responses travel across HTTP networks. While keeping the core query language transport agnostic, the specification introduces the `application/graphql-response+json` media type. This explicit categorization allows modern clients and proxies to reliably parse and optimize GraphQL traffic payloads. [Source: TLDR_DEV](https://graphql.org/blog/2026-11-12-announcing-graphql-over-http-spec/)
+
+### 🧠 ### [🧠 Anthropic Introduces Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
+Anthropic has rolled out Claude Ship, an automated agent framework designed to manage GitHub pull requests on Team and Enterprise plans. The system uses specialized subagents to review code, apply targeted bug fixes, and execute policy-based approvals against repository rules. Developers can trigger the workflow directly via a new `/ship` command to accelerate deployment pipelines. [Source: TLDR_DEV](https://claude.com/resources/articles/introducing-claude-ship)
+
+### 🛠️ ### [🛠️ Edera's Object Capability Bounded Authority](https://www.infoq.com/news/2026/11/ai-credentials-isolation/)
+Edera has announced Object Capability Bounded Authority, a novel security architecture designed to isolate sensitive credentials from AI agent workloads and MCP servers. The model utilizes hypervisor-enforced capabilities to restrict agents to explicitly authorized actions without storing permanent secrets within the container environment. Initial implementations target scoped command execution and workload-specific identity federation. [Source: InfoQ](https://www.infoq.com/news/2026/11/ai-credentials-isolation/)
+
+### ⚡ ### [⚡ Announcing Rust 1.100.0](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
+Rust 1.100.0 has been officially stabilized, marking a major milestone by integrating the long-awaited never type (`!`) and making `Infallible` an official alias for it. The release also includes the core custom-allocator APIs, the `DropGuard` utility, and enhanced Cargo diagnostics for detecting unused dependencies. These additions refine type safety and system-level resource management for Rust developers. [Source: TLDR_TECH](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
+
+Generated from 1087 articles across 9 sources.
