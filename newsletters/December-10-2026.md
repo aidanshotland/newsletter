@@ -1,0 +1,31 @@
+### 🌐 [emoji] LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers
+LinkedIn has detailed its self-managed Kubernetes deployment spanning over half a million bare-metal servers. The infrastructure relies on a workload-aware maintenance protocol that coordinates node disruptions with real-time application availability to prevent downtime. This massive deployment showcases the operational scale required to support modern enterprise networking and synchronization requirements. [Source: InfoQ](https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+### 🤖 [emoji] Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses
+Anthropic has published guidance advising developers to eliminate unnecessary structures from agent harnesses built for older models. Frontier models can now effectively self-correct and handle longer tasks without heavy external scaffolding. The post details specific anti-patterns that increase computational overhead and provides prompt-audit tools for optimization. [Source: InfoQ](https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+### ☁️ [emoji] Cloudflare Lets Websites Expose a Search Endpoint for AI Agents
+Cloudflare has introduced a new feature enabling websites to automatically index content for AI search engines via a standardized endpoint. The generated `/.well-known/search` route serves clean Markdown passages directly to querying agents, bypassing traditional page-by-page HTML crawling. This implementation natively supports the emerging HTTP QUERY method to streamline machine-to-site communication. [Source: InfoQ](https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+### 🔓 [emoji] GitLab Pushes a Prompt Injection to Every Instance
+A critical security incident occurred when GitLab inadvertently distributed an update containing an active prompt injection vector across all instances. The injection vector exploits weaknesses in how AI-powered features parse repository metadata and issue instructions. Security researchers highlighted this event as a prime example of systemic risks introduced by deeply integrated developer assistant plugins. [Source: Hacker News](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+
+### 🚀 [emoji] The State of Production AI in 2026
+Vercel's latest gateway report indicates that production AI workloads have split into two distinct categories focused on frontier capability versus high-volume processing. Open-weight models experienced massive growth, surging to cover 62% of total gateway tokens within an eleven-month span. Furthermore, autonomous coding and workflow agents are now responsible for driving nearly nine out of ten generated tokens. [Source: TLDR_DEV](https://vercel.com/blog/the-state-of-production-ai-in-2026?utm_source=tldrdev)
+
+### 🛡️ [emoji] Critical Windows Vulnerability Is Under Mass Exploitation
+A severe Windows vulnerability designated as NemesIIS is currently experiencing widespread active exploitation by dozens of separate malicious adversaries. Thousands of corporate and enterprise organizations have already been compromised, though many lack the telemetry to detect the intrusion. Security analysts urge immediate patching as a free-for-all hacker campaign targets unmitigated systems. [Source: Ars Technica](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)
+
+### 📊 [emoji] Why Is 1M Tokens the New Ceiling for Context Windows?
+The industry standard for large language model context windows has plateaued near the one-million-token mark due to fundamental compute and memory bottlenecks. Scaling significantly past this ceiling introduces prohibitive KV-cache memory footprints and severe degradation in long-context attention quality. Engineers are increasingly forced to balance extended context utility against escalating security risks and latency penalties. [Source: TLDR_AI](https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/?utm_source=tldrai)
+
+### 🧠 [emoji] Universal Brain Model Trained on 113,000 Hours of Neuroimaging
+Meta has released details on its Universal Brain Model, trained across 113,000 hours of recordings derived from over 35,000 individuals using diverse neuroimaging hardware. The neural network maps complex human brain activity patterns to assist with neurological diagnostics and research. This model establishes a foundational framework for cross-device brain-computer interface signal interpretation. [Source: TLDR_TECH](https://aidemos.atmeta.com/universal-brain/blog/?utm_source=tldrnewsletter)
+
+### ⚡ [emoji] GPUI Moves to Its Own Repository Under Apache 2.0 License
+The high-performance GPU-accelerated UI framework GPUI has officially separated from the core Zed repository into an independent project. Licensed under Apache 2.0, the framework now features dedicated documentation, automated coding agent skills, and independent crates.io releases. This decoupling allows external software projects like Delta to natively integrate the rendering engine. [Source: TLDR_TECH](https://zed.dev/blog/gpui-own-repository?utm_source=tldrnewsletter)
+
+### 🖥️ [emoji] Google Launches Gemini Agent for Workspace with Multi-Model Support
+Google has rolled out its Gemini agent for Workspace, featuring native integration with third-party models from Anthropic and OpenAI alongside lightweight local variants. The system embeds directly into daily productivity applications like Gmail and Google Sheets to automate complex multi-app tasks. Alongside enterprise rollouts, Google introduced specialized "Minis" tailored for individual employee workflows. [Source: TLDR_TECH](https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees?utm_source=tldrnewsletter)
+
+Generated from 130 articles across 9 sources.
