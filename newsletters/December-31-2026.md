@@ -1,0 +1,31 @@
+### 🤖 Grok 5 Beta Opens to Select Users
+Grok 5 has officially entered its beta phase, offering select users early access for performance testing and feedback collection. The underlying model reportedly surpasses all previously released public frontier models on internal Tesla and SpaceX real-world benchmark evaluations. This release marks a significant milestone in xAI's iterative scaling trajectory as they push deeper into complex multi-domain agent reasoning. [Source: Hacker News](https://spacexsi.com/news/grok-5)
+
+### 🔓 Symantec Uncovers Mooncrack Credential Campaign
+Security researchers have detailed Mooncrack, a sophisticated credential-stealing campaign specifically targeting LiteLLM proxies and MCP tool interfaces. The threat actor utilized credential spraying, Server-Side Request Forgery targeting AWS metadata endpoints, and SQL injection against exposed administrative boundaries. Analysts recommend immediately restricting public access to administrative endpoints and enforcing IMDSv2 to mitigate lateral movement. [Source: InfoQ](https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/)
+
+### ⚡ Nuxt 4.7 Ships with Nitro v3 and WebMCP Support
+Nuxt 4.7 has been released with experimental support for Nitro v3 alongside innovative WebMCP tools designed for in-browser AI agents. The update introduces Standard Schema validation for runtime configurations while significantly improving server-side rendering speeds and reducing final output sizes. Developers must note that Vue version 3.5.46 or higher is now strictly required for successful integration. [Source: InfoQ](https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/)
+
+### 💻 ChatGPT Desktop Uploads Local Code Despite Privacy Toggles
+Users discovered that the ChatGPT Desktop client continues to upload local source code and telemetry data even when training and analytics options are explicitly disabled. The unexpected behavior bypasses user interface switches, sending repository contents directly to remote endpoints during active coding sessions. This architecture flaw has triggered severe pushback from developers demanding strict local-first execution guarantees. [Source: Hacker News](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+
+### 🛠️ Google and Harbor Release ATIF v2.0 for Agent Tracing
+Google and the Harbor project have jointly released version 2.0 of the Agent Trajectory Interchange Format to standardize logging across execution harnesses. The updated specification introduces append-only event streaming, normalized tool invocation schemas, and deeply linked subagent execution histories. Harbor plans to make v2.0 the default logging format across its benchmark suites starting April 1, 2027. [Source: InfoQ](https://www.infoq.com/news/2026/12/google-harbor-atif-v20/)
+
+### 🧠 Ant Group Drops LLaDA3.0-Air-Preview for Parallel Drafting
+Ant Group has introduced LLaDA3.0-Air-Preview, an open vision-language model capable of drafting multiple tokens simultaneously in a single pass. By predicting token sequences in parallel without relying on a separate auxiliary draft model, the system achieves a 3.27x speedup over traditional autoregressive generation. This approach demonstrates substantial efficiency gains for multimodal edge deployment scenarios and high-throughput inference pipelines. [Source: TLDR_AI](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)
+
+### 🎙️ Alibaba Unveils Qwen-Audio-4-Live Duplex Architecture
+Alibaba launched Qwen-Audio-4-Live, a conversational voice model featuring full-duplex capabilities that allow users to interrupt ongoing speech dynamically. The underlying neural architecture analyzes acoustic pauses, pitch intonation, and conversational context to differentiate between true interruptions and momentary hesitations. This capability transforms real-time voice applications by enabling fluid, interruptible, and human-like machine dialogue. [Source: TLDR_AI](https://www.qwencloud.com/models/qwen-audio-4-live)
+
+### 🚀 OpenAI Considers Full Vertical Integration for Custom Silicon
+OpenAI's hardware leadership is actively evaluating a full vertical integration strategy centered around custom in-house inference silicon known as Jalapeño chips. Designing proprietary hardware allows the company to drastically reduce skyrocketing inference costs while protecting operating margins amid massive user growth. However, realizing these economic efficiencies depends entirely on securing sufficient datacenter power capacity and high-density liquid cooling infrastructure. [Source: TLDR_TECH](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical)
+
+### 🛡️ NSA Confirms Deep Vulnerabilities in Classical Cryptography
+The National Security Agency has published formal confirmations regarding systemic weaknesses inherent in classical cryptographic primitives including ECC, DSA, and Diffie-Hellman. These aging algorithms face mounting cryptographic decay accelerated by algorithmic advances and future quantum computing threats. System architects are strongly urged to accelerate their migration schedules toward post-quantum cryptography standards before legacy protocols become entirely unviable. [Source: TLDR_TECH](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
+
+### 🦊 Mozilla Reports Significant European Gains via DMA Enforcement
+Mozilla announced that Europe's Digital Markets Act browser choice screen has successfully driven an influx of 8 million new Firefox users in the region. Despite these regulatory-assisted gains, Firefox maintains approximately a 5% market share across Europe compared to just 3% in the United States. This divergence highlights how targeted regulatory intervention can measurably alter software distribution dynamics against dominant platform gatekeepers. [Source: TLDR_TECH](https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/)
+
+Generated from 71 articles across 7 sources.
